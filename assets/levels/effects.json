@@ -1,0 +1,825 @@
+{
+  "birdAnimations": {
+    "blueBird": {
+      "delayToNextAnimation": 4,
+      "frames": {},
+      "time": 0.5
+    }
+  },
+  "featherSizeLarge": 2.7,
+  "featherSizeMedium": 1,
+  "featherSizeSmall": 0.2,
+  "featherSpinSpeed": 5,
+  "introAnimation": [
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1",
+        "BIRD_FLYING_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2",
+        "BIRD_FLYING_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1",
+        "BIRD_FLYING_3"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2",
+        "BIRD_FLYING_4"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_1",
+        "BIRD_FLYING_5"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SLEEP_2",
+        "BIRD_FLYING_6"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_OK",
+        "BIRD_NORMAL_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZE_1",
+        "BIRD_NORMAL_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZE_2",
+        "BIRD_FLIP_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZE_2",
+        "BIRD_FLIP_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_FLIP_3"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_FLIP_4"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_FLIP_5"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_GROUND"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_GROUND",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_1",
+        "PIGLETTE_SNEEZED_1",
+        "BIRD_NORMAL_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_2",
+        "PIGLETTE_SNEEZED_2",
+        "BIRD_NORMAL_3"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_3",
+        "BIRD_NORMAL_4",
+        "CUTSCENE_YELLOW_BIRD_2"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_GROUND_TALK",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "1": "SWEARING",
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_GROUND_TALK",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_TALK",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_TALK",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_TALK",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_TALK",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_TALK",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_TALK",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_TALK",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_TALK",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_TALK",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_TALK",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_TALK",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_TALK",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_TALK",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_TALK",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_TALK",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_TALK",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_TALK",
+        "CUTSCENE_BLACK_BIRD_1",
+        "CUTSCENE_RED_BIRD_TALK",
+        "CUTSCENE_GREEN_BIRD_1",
+        "SWEARING"
+      ],
+      "time": 0.33
+    },
+    {
+      "sprites": [
+        "BEGINNING_BG_4",
+        "BIRD_NORMAL_5",
+        "CUTSCENE_YELLOW_BIRD_1",
+        "CUTSCENE_BLACK_BIRD_TALK",
+        "CUTSCENE_RED_BIRD_1",
+        "CUTSCENE_GREEN_BIRD_TALK",
+        "SWEARING"
+      ],
+      "time": 0.33
+    }
+  ],
+  "lifeTimeRandom": 1,
+  "particles": {
+    "bigExplosionBuff": {
+      "animation": "lifeTime",
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 8,
+      "maxScaleEnd": 6.75,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 8,
+      "minScaleEnd": 6.75,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "EXPLOSION_CLOUD_1",
+        "EXPLOSION_CLOUD_2",
+        "EXPLOSION_CLOUD_3",
+        "EXPLOSION_CLOUD_4",
+        "EXPLOSION_CLOUD_5",
+        "EXPLOSION_CLOUD_6"
+      ]
+    },
+    "bigSmokeBuff": {
+      "animation": "lifeTime",
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.35,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 6,
+      "maxScaleEnd": 4.75,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 6,
+      "minScaleEnd": 4.75,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "SMOKE_CLOUD_1",
+        "SMOKE_CLOUD_2",
+        "SMOKE_CLOUD_3",
+        "SMOKE_CLOUD_4",
+        "SMOKE_CLOUD_5",
+        "SMOKE_CLOUD_6"
+      ]
+    },
+    "blackBuff": {
+      "gravityX": 0,
+      "gravityY": -10,
+      "lifeTime": 1,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 1,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.2,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "BLACK_FEATHER_1",
+        "BLACK_FEATHER_2",
+        "BLACK_FEATHER_3"
+      ]
+    },
+    "blueBirdTrail": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 1,
+      "maxScaleEnd": 0.2,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.1,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "BLUE_FEATHER_1",
+        "BLUE_FEATHER_2",
+        "BLUE_FEATHER_3"
+      ]
+    },
+    "blueBuff": {
+      "gravityX": 0,
+      "gravityY": -10,
+      "lifeTime": 1,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 1,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.2,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "BLUE_FEATHER_1",
+        "BLUE_FEATHER_2",
+        "BLUE_FEATHER_3",
+        "BLUE_FEATHER_1",
+        "BLUE_FEATHER_2",
+        "BLUE_FEATHER_3",
+        "SMOKE_BUFF_1",
+        "SMOKE_BUFF_2"
+      ]
+    },
+    "bombBirdTrail": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 2,
+      "maxScaleEnd": 0.2,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 2,
+      "minScaleEnd": 0.1,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "EXPLOSION_CLOUD_1"
+      ]
+    },
+    "bomberBirdTrail": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 1,
+      "maxScaleEnd": 0.2,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.1,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "GREEN_FEATHER_1",
+        "GREEN_FEATHER_2",
+        "GREEN_FEATHER_3"
+      ]
+    },
+    "eggShells": {
+      "gravityX": 0,
+      "gravityY": -20,
+      "lifeTime": 1.5,
+      "maxAngleVel": 4,
+      "maxScaleBegin": 1.3,
+      "maxScaleEnd": 0.8,
+      "maxVel": 60,
+      "minAngleVel": -4,
+      "minScaleBegin": 0.8,
+      "minScaleEnd": 0.5,
+      "minVel": -60,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "EGG_SHELL_1",
+        "EGG_SHELL_2",
+        "EGG_SHELL_3"
+      ]
+    },
+    "explosion": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.25,
+      "maxAngleVel": 11,
+      "maxScaleBegin": 2.5,
+      "maxScaleEnd": 0,
+      "maxVel": 0,
+      "minAngleVel": 11,
+      "minScaleBegin": 2.5,
+      "minScaleEnd": 0,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "EXPLOSION"
+      ]
+    },
+    "explosionBuff": {
+      "animation": "lifeTime",
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 2,
+      "maxScaleEnd": 1.75,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 2,
+      "minScaleEnd": 1.75,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "EXPLOSION_CLOUD_1",
+        "EXPLOSION_CLOUD_2",
+        "EXPLOSION_CLOUD_3",
+        "EXPLOSION_CLOUD_4",
+        "EXPLOSION_CLOUD_5",
+        "EXPLOSION_CLOUD_6"
+      ]
+    },
+    "greenBuff": {
+      "gravityX": 0,
+      "gravityY": -10,
+      "lifeTime": 1,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 1,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.2,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "GREEN_FEATHER_1",
+        "GREEN_FEATHER_2",
+        "GREEN_FEATHER_3",
+        "GREEN_FEATHER_1",
+        "GREEN_FEATHER_2",
+        "GREEN_FEATHER_3",
+        "SMOKE_BUFF_1",
+        "SMOKE_BUFF_2"
+      ]
+    },
+    "lightBuff": {
+      "gravityX": 0,
+      "gravityY": 200,
+      "lifeTime": 1.4,
+      "maxAngleVel": 8,
+      "maxScaleBegin": 1.5,
+      "maxScaleEnd": 0.3,
+      "maxVel": 120,
+      "minAngleVel": -8,
+      "minScaleBegin": 1.2,
+      "minScaleEnd": 0.2,
+      "minVel": -120,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "LIGHT_PARTICLE_1",
+        "LIGHT_PARTICLE_2",
+        "LIGHT_PARTICLE_3",
+        "LIGHT_PARTICLE_4",
+        "LIGHT_PARTICLE_5"
+      ]
+    },
+    "mightyEagleParticles": {
+      "gravityX": 20,
+      "gravityY": -10,
+      "lifeTime": 3,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 5.4,
+      "maxScaleEnd": 2,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 2,
+      "minScaleEnd": 0.4,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "GREEN_FEATHER_1",
+        "GREEN_FEATHER_2",
+        "BLACK_FEATHER_1",
+        "BLACK_FEATHER_2",
+        "BLACK_FEATHER_3"
+      ]
+    },
+    "redBirdTrail": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 1,
+      "maxScaleEnd": 0.2,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.1,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "RED_FEATHER_1",
+        "RED_FEATHER_2",
+        "RED_FEATHER_3"
+      ]
+    },
+    "redBuff": {
+      "gravityX": 0,
+      "gravityY": -10,
+      "lifeTime": 1,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 1,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.2,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "RED_FEATHER_1",
+        "RED_FEATHER_2",
+        "RED_FEATHER_3",
+        "RED_FEATHER_1",
+        "RED_FEATHER_2",
+        "RED_FEATHER_3",
+        "SMOKE_BUFF_1",
+        "SMOKE_BUFF_2"
+      ]
+    },
+    "rockBuff": {
+      "gravityX": 0,
+      "gravityY": 150,
+      "lifeTime": 1.3,
+      "maxAngleVel": 7,
+      "maxScaleBegin": 2.2,
+      "maxScaleEnd": 0.4,
+      "maxVel": 120,
+      "minAngleVel": -7,
+      "minScaleBegin": 1.7,
+      "minScaleEnd": 0.2,
+      "minVel": -120,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "ROCK_PARTICLE_1",
+        "ROCK_PARTICLE_2",
+        "ROCK_PARTICLE_3"
+      ]
+    },
+    "smokeBuff": {
+      "animation": "lifeTime",
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.35,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 1.5,
+      "maxScaleEnd": 1.5,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 1.5,
+      "minScaleEnd": 1.5,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "SMOKE_CLOUD_1",
+        "SMOKE_CLOUD_2",
+        "SMOKE_CLOUD_3",
+        "SMOKE_CLOUD_4",
+        "SMOKE_CLOUD_5",
+        "SMOKE_CLOUD_6"
+      ]
+    },
+    "woodenBuff": {
+      "gravityX": 0,
+      "gravityY": 120,
+      "lifeTime": 1.7,
+      "maxAngleVel": 8,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 0.5,
+      "maxVel": 100,
+      "minAngleVel": -8,
+      "minScaleBegin": 1.8,
+      "minScaleEnd": 0.3,
+      "minVel": -100,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "WOOD_PARTICLE_1",
+        "WOOD_PARTICLE_1",
+        "WOOD_PARTICLE_1"
+      ]
+    },
+    "yellowBirdTrail": {
+      "gravityX": 0,
+      "gravityY": 0,
+      "lifeTime": 0.3,
+      "maxAngleVel": 2,
+      "maxScaleBegin": 1,
+      "maxScaleEnd": 0.2,
+      "maxVel": 0,
+      "minAngleVel": -2,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.1,
+      "minVel": 0,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "YELLOW_FEATHER_1",
+        "YELLOW_FEATHER_2",
+        "YELLOW_FEATHER_3"
+      ]
+    },
+    "yellowBuff": {
+      "gravityX": 0,
+      "gravityY": -10,
+      "lifeTime": 1,
+      "maxAngleVel": 5,
+      "maxScaleBegin": 2.7,
+      "maxScaleEnd": 1,
+      "maxVel": 50,
+      "minAngleVel": -5,
+      "minScaleBegin": 1,
+      "minScaleEnd": 0.2,
+      "minVel": -50,
+      "sheet": "INGAME_BIRDS_1",
+      "sprites": [
+        "YELLOW_FEATHER_1",
+        "YELLOW_FEATHER_2",
+        "YELLOW_FEATHER_3",
+        "YELLOW_FEATHER_1",
+        "YELLOW_FEATHER_2",
+        "YELLOW_FEATHER_3",
+        "SMOKE_BUFF_1",
+        "SMOKE_BUFF_2"
+      ]
+    }
+  },
+  "scaleFactor": 2
+}

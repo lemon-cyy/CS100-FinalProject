@@ -1,0 +1,309 @@
+{
+  "birds": [
+    "RedBird",
+    "RedBird",
+    "RedBird"
+  ],
+  "camera": {
+    "bird": {
+      "bottom": -57.1832,
+      "ipad": {
+        "bottom": 282.004,
+        "left": -539.421,
+        "px": 129.176,
+        "py": -256.525,
+        "right": 1545.5,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.765783,
+        "sy": 0.765783,
+        "top": -757.973
+      },
+      "iphone": {
+        "bottom": -57.1832,
+        "left": -462.229,
+        "px": -121.32,
+        "py": -192.773,
+        "right": 1091.26,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.704,
+        "sy": 0.704,
+        "top": -420.046
+      },
+      "left": -494.189,
+      "px": -121.32,
+      "py": -192.773,
+      "right": 1117.51,
+      "screenHeight": 1024,
+      "screenWidth": 1680,
+      "sx": 2.2528,
+      "sy": 2.2528,
+      "top": -420.046,
+      "version": "0.02",
+      "windows": {
+        "px": 194.125,
+        "py": -256.525,
+        "screenHeight": 1050,
+        "screenWidth": 1680,
+        "sx": 1.04697,
+        "sy": 1.04697
+      }
+    },
+    "castle": {
+      "bottom": 23.9847,
+      "ipad": {
+        "px": 824.891,
+        "py": -250.178,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.815783,
+        "sy": 0.815783
+      },
+      "iphone": {
+        "bottom": 23.9847,
+        "left": 409.44,
+        "px": 811.225,
+        "py": -243.872,
+        "right": 1213.01,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.597334,
+        "sy": 0.170667,
+        "top": -511.729
+      },
+      "left": 371.773,
+      "px": 811.225,
+      "py": -243.872,
+      "right": 1250.68,
+      "screenHeight": 1024,
+      "screenWidth": 1680,
+      "sx": 1.91147,
+      "sy": 0.546134,
+      "top": -511.729,
+      "version": "0.02",
+      "windows": {
+        "bottom": 220.535,
+        "left": 71.7496,
+        "px": 824.891,
+        "py": -250.178,
+        "right": 1578.03,
+        "screenHeight": 1050,
+        "screenWidth": 1680,
+        "sx": 1.11533,
+        "sy": 1.11533,
+        "top": -720.891
+      }
+    }
+  },
+  "chapter": 1,
+  "groundY": 0.0,
+  "id": "1-01",
+  "joints": [],
+  "objects": [
+    {
+      "angle": 3.8624e-06,
+      "definition": "Estrade02",
+      "id": "Estrade02_1",
+      "name": "Estrade02_1",
+      "type": "Estrade02",
+      "x": 37.2587,
+      "y": -1.30032
+    },
+    {
+      "angle": 6.42143e-06,
+      "definition": "Estrade02",
+      "id": "Estrade02_3",
+      "name": "Estrade02_3",
+      "type": "Estrade02",
+      "x": 45.9577,
+      "y": -1.31647
+    },
+    {
+      "angle": 1.56313,
+      "definition": "LightBlock4",
+      "id": "LightBlock4_3",
+      "name": "LightBlock4_3",
+      "type": "LightBlock4",
+      "x": 40.3299,
+      "y": -5.82188
+    },
+    {
+      "angle": 1.57466,
+      "definition": "LightBlock4",
+      "id": "LightBlock4_4",
+      "name": "LightBlock4_4",
+      "type": "LightBlock4",
+      "x": 43.0997,
+      "y": -5.83014
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_2",
+      "name": "RedBird_2",
+      "startNumber": 2,
+      "type": "RedBird",
+      "x": 3.14392,
+      "y": -1.0203
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_3",
+      "name": "RedBird_3",
+      "startNumber": 3,
+      "type": "RedBird",
+      "x": -0.0829769,
+      "y": -1.01906
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_4",
+      "name": "RedBird_4",
+      "startNumber": 1,
+      "type": "RedBird",
+      "x": -12.25,
+      "y": -0.973571
+    },
+    {
+      "angle": 0.0144366,
+      "definition": "SmallPiglette",
+      "id": "SmallPiglette_7",
+      "name": "SmallPiglette_7",
+      "type": "SmallPiglette",
+      "x": 41.919,
+      "y": -13.8798
+    },
+    {
+      "angle": 6.28293,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_1",
+      "name": "WoodBlock2_1",
+      "type": "WoodBlock2",
+      "x": 41.7727,
+      "y": -12.2908
+    },
+    {
+      "angle": 1.5708,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_6",
+      "name": "WoodBlock2_6",
+      "type": "WoodBlock2",
+      "x": 33.5301,
+      "y": -3.65809
+    },
+    {
+      "angle": 1.5708,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_7",
+      "name": "WoodBlock2_7",
+      "type": "WoodBlock2",
+      "x": 49.6015,
+      "y": -3.65809
+    },
+    {
+      "angle": 1.5708,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_8",
+      "name": "WoodBlock2_8",
+      "type": "WoodBlock2",
+      "x": 42.0122,
+      "y": -21.6938
+    },
+    {
+      "angle": 3.1413,
+      "definition": "WoodBlock4",
+      "id": "WoodBlock4_1",
+      "name": "WoodBlock4_1",
+      "type": "WoodBlock4",
+      "x": 41.9082,
+      "y": -20.1697
+    },
+    {
+      "angle": 6.27877,
+      "definition": "WoodBlock4",
+      "id": "WoodBlock4_4",
+      "name": "WoodBlock4_4",
+      "type": "WoodBlock4",
+      "x": 41.6706,
+      "y": -3.31709
+    },
+    {
+      "angle": 6.27991,
+      "definition": "WoodBlock4",
+      "id": "WoodBlock4_5",
+      "name": "WoodBlock4_5",
+      "type": "WoodBlock4",
+      "x": 41.6825,
+      "y": -8.34244
+    },
+    {
+      "angle": 4.71386,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_1",
+      "name": "WoodBlock6_1",
+      "type": "WoodBlock6",
+      "x": 38.0541,
+      "y": -6.7479
+    },
+    {
+      "angle": 4.70994,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_2",
+      "name": "WoodBlock6_2",
+      "type": "WoodBlock6",
+      "x": 45.2127,
+      "y": -6.74944
+    },
+    {
+      "angle": 6.28294,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_3",
+      "name": "WoodBlock6_3",
+      "type": "WoodBlock6",
+      "x": 41.6908,
+      "y": -11.2219
+    },
+    {
+      "angle": 1.57111,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_4",
+      "name": "WoodBlock6_4",
+      "type": "WoodBlock6",
+      "x": 39.9323,
+      "y": -15.6955
+    },
+    {
+      "angle": 1.5707,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_5",
+      "name": "WoodBlock6_5",
+      "type": "WoodBlock6",
+      "x": 43.7463,
+      "y": -15.6963
+    },
+    {
+      "angle": 0,
+      "definition": "Ground",
+      "id": "ground",
+      "name": "ground",
+      "type": "Ground",
+      "x": 20.9039,
+      "y": 5
+    }
+  ],
+  "originalId": "Level1",
+  "physicsToWorld": 20,
+  "slingshot": {
+    "x": -12.25,
+    "y": -8.323571000000001
+  },
+  "stage": 1,
+  "starLimits": [
+    30000,
+    32000
+  ],
+  "theme": "theme1"
+}

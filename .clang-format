@@ -1,0 +1,6 @@
+Language: Cpp
+BasedOnStyle: LLVM
+IndentWidth: 4           # 缩进 4 格
+AccessModifierOffset: -4 # public/private 左对齐
+ColumnLimit: 100         # 每行最多 100 个字符
+# 团队协作请保持该文件一致，避免因格式化风格不同导致大量合并冲突

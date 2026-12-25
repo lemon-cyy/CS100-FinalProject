@@ -1,0 +1,455 @@
+{
+  "birds": [
+    "YellowBird",
+    "YellowBird",
+    "YellowBird",
+    "YellowBird",
+    "YellowBird"
+  ],
+  "camera": {
+    "bird": {
+      "bottom": 86.2854,
+      "ipad": {
+        "px": 313.951,
+        "py": -240.871,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.819019,
+        "sy": 0.819019
+      },
+      "iphone": {
+        "bottom": 86.2854,
+        "left": -253.803,
+        "px": 153.927,
+        "py": -192.448,
+        "right": 1907.02,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.588625,
+        "sy": 0.588625,
+        "top": -464.268
+      },
+      "left": -253.803,
+      "px": 153.927,
+      "py": -192.448,
+      "right": 1907.02,
+      "screenHeight": 320,
+      "screenWidth": 480,
+      "sx": 0.588625,
+      "sy": 0.588625,
+      "top": -464.268,
+      "version": "0.02"
+    },
+    "castle": {
+      "bottom": 37.7464,
+      "ipad": {
+        "bottom": 182.359,
+        "left": 848.861,
+        "px": 1377.23,
+        "py": -213.918,
+        "right": 1905.6,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.969019,
+        "sy": 0.969019,
+        "top": -610.195
+      },
+      "iphone": {
+        "bottom": 37.7464,
+        "left": 1091.56,
+        "px": 1462.89,
+        "py": -209.804,
+        "right": 1834.22,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.646333,
+        "sy": 0.56,
+        "top": -457.354
+      },
+      "left": 1091.56,
+      "px": 1462.89,
+      "py": -209.804,
+      "right": 1834.22,
+      "screenHeight": 320,
+      "screenWidth": 480,
+      "sx": 0.646333,
+      "sy": 0.56,
+      "top": -457.354,
+      "version": "0.02"
+    }
+  },
+  "chapter": 1,
+  "groundY": 0.0,
+  "id": "1-20",
+  "joints": [],
+  "objects": [
+    {
+      "angle": 0.000254758,
+      "definition": "SmallPiglette",
+      "id": "SmallPiglette_1",
+      "name": "SmallPiglette_1",
+      "type": "SmallPiglette",
+      "x": 73.2288,
+      "y": -1.18853
+    },
+    {
+      "angle": 0.000219123,
+      "definition": "SmallPiglette",
+      "id": "SmallPiglette_2",
+      "name": "SmallPiglette_2",
+      "type": "SmallPiglette",
+      "x": 79.042,
+      "y": -1.14683
+    },
+    {
+      "angle": 0.000219123,
+      "definition": "StaticBlockTheme01_05",
+      "id": "StaticBlockTheme03_05_2",
+      "name": "StaticBlockTheme03_05_2",
+      "type": "StaticBlockTheme01_05",
+      "x": 85.923,
+      "y": 0.838576
+    },
+    {
+      "angle": 0.000219123,
+      "definition": "StaticBlockTheme01_05",
+      "id": "StaticBlockTheme03_05_4",
+      "name": "StaticBlockTheme03_05_4",
+      "type": "StaticBlockTheme01_05",
+      "x": 66.0996,
+      "y": 0.992914
+    },
+    {
+      "angle": 3.11342,
+      "definition": "StoneBlock3",
+      "id": "StoneBlock3_1",
+      "name": "StoneBlock3_1",
+      "type": "StoneBlock3",
+      "x": 68.4938,
+      "y": -11.1786
+    },
+    {
+      "angle": 3.11333,
+      "definition": "StoneBlock5",
+      "id": "StoneBlock5_1",
+      "name": "StoneBlock5_1",
+      "type": "StoneBlock5",
+      "x": 67.9066,
+      "y": -9.1254
+    },
+    {
+      "angle": 6.26601,
+      "definition": "StoneBlock5",
+      "id": "StoneBlock5_2",
+      "name": "StoneBlock5_2",
+      "type": "StoneBlock5",
+      "x": 79.7945,
+      "y": -7.26783
+    },
+    {
+      "angle": 6.15656,
+      "definition": "StoneBlock7",
+      "id": "StoneBlock7_1",
+      "name": "StoneBlock7_1",
+      "type": "StoneBlock7",
+      "x": 74.6721,
+      "y": -19.3837
+    },
+    {
+      "angle": 6.28292,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_1",
+      "name": "WoodBlock2_1",
+      "type": "WoodBlock2",
+      "x": 82.1685,
+      "y": -4.67167
+    },
+    {
+      "angle": 6.27743,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_2",
+      "name": "WoodBlock2_2",
+      "type": "WoodBlock2",
+      "x": 75.8323,
+      "y": -4.59232
+    },
+    {
+      "angle": 6.26447,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_3",
+      "name": "WoodBlock2_3",
+      "type": "WoodBlock2",
+      "x": 69.5676,
+      "y": -13.9164
+    },
+    {
+      "angle": 3.12312,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_1",
+      "name": "WoodBlock3_1",
+      "type": "WoodBlock3",
+      "x": 66.3094,
+      "y": -11.1262
+    },
+    {
+      "angle": 6.26494,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_2",
+      "name": "WoodBlock3_2",
+      "type": "WoodBlock3",
+      "x": 75.6421,
+      "y": -13.4446
+    },
+    {
+      "angle": 3.12506,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_3",
+      "name": "WoodBlock3_3",
+      "type": "WoodBlock3",
+      "x": 76.8253,
+      "y": -9.31385
+    },
+    {
+      "angle": 0.00238363,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_4",
+      "name": "WoodBlock3_4",
+      "type": "WoodBlock3",
+      "x": 62.1251,
+      "y": -5.00298
+    },
+    {
+      "angle": 3.12432,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_5",
+      "name": "WoodBlock3_5",
+      "type": "WoodBlock3",
+      "x": 79.3107,
+      "y": -11.3314
+    },
+    {
+      "angle": 3.12119,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_6",
+      "name": "WoodBlock3_6",
+      "type": "WoodBlock3",
+      "x": 70.9498,
+      "y": -9.19628
+    },
+    {
+      "angle": 3.14262,
+      "definition": "WoodBlock3",
+      "id": "WoodBlock3_7",
+      "name": "WoodBlock3_7",
+      "type": "WoodBlock3",
+      "x": 64.8111,
+      "y": -9.07349
+    },
+    {
+      "angle": 6.26466,
+      "definition": "WoodBlock4",
+      "id": "WoodBlock4_1",
+      "name": "WoodBlock4_1",
+      "type": "WoodBlock4",
+      "x": 72.5697,
+      "y": -13.971
+    },
+    {
+      "angle": 1.56934,
+      "definition": "WoodBlock4",
+      "id": "WoodBlock4_2",
+      "name": "WoodBlock4_2",
+      "type": "WoodBlock4",
+      "x": 75.765,
+      "y": -2.07836
+    },
+    {
+      "angle": 1.55201,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_1",
+      "name": "WoodBlock5_1",
+      "type": "WoodBlock5",
+      "x": 72.254,
+      "y": -16.4838
+    },
+    {
+      "angle": 3.14167,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_2",
+      "name": "WoodBlock5_2",
+      "type": "WoodBlock5",
+      "x": 69.4643,
+      "y": -4.99818
+    },
+    {
+      "angle": 6.26596,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_3",
+      "name": "WoodBlock5_3",
+      "type": "WoodBlock5",
+      "x": 79.836,
+      "y": -9.30432
+    },
+    {
+      "angle": 3.14183,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_4",
+      "name": "WoodBlock5_4",
+      "type": "WoodBlock5",
+      "x": 65.2977,
+      "y": -5.00022
+    },
+    {
+      "angle": 3.14196,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_5",
+      "name": "WoodBlock5_5",
+      "type": "WoodBlock5",
+      "x": 64.8067,
+      "y": -7.03642
+    },
+    {
+      "angle": 0.0132397,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_6",
+      "name": "WoodBlock5_6",
+      "type": "WoodBlock5",
+      "x": 78.6738,
+      "y": -13.4668
+    },
+    {
+      "angle": 1.58314,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_7",
+      "name": "WoodBlock5_7",
+      "type": "WoodBlock5",
+      "x": 77.1017,
+      "y": -16.4884
+    },
+    {
+      "angle": 3.11998,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_1",
+      "name": "WoodBlock6_1",
+      "type": "WoodBlock6",
+      "x": 72.8457,
+      "y": -7.68629
+    },
+    {
+      "angle": 6.26474,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_2",
+      "name": "WoodBlock6_2",
+      "type": "WoodBlock6",
+      "x": 73.9424,
+      "y": -11.8609
+    },
+    {
+      "angle": 3.12286,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_3",
+      "name": "WoodBlock6_3",
+      "type": "WoodBlock6",
+      "x": 70.3672,
+      "y": -12.8617
+    },
+    {
+      "angle": 3.12509,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_4",
+      "name": "WoodBlock6_4",
+      "type": "WoodBlock6",
+      "x": 79.2247,
+      "y": -5.70623
+    },
+    {
+      "angle": 3.12228,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_5",
+      "name": "WoodBlock6_5",
+      "type": "WoodBlock6",
+      "x": 73.725,
+      "y": -10.8008
+    },
+    {
+      "angle": 6.25939,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_6",
+      "name": "WoodBlock6_6",
+      "type": "WoodBlock6",
+      "x": 72.9882,
+      "y": -6.63909
+    },
+    {
+      "angle": 0,
+      "definition": "YellowBird",
+      "id": "YellowBird_1",
+      "name": "YellowBird_1",
+      "startNumber": 4,
+      "type": "YellowBird",
+      "x": -8.6315,
+      "y": -1.33721
+    },
+    {
+      "angle": 0,
+      "definition": "YellowBird",
+      "id": "YellowBird_2",
+      "name": "YellowBird_2",
+      "startNumber": 2,
+      "type": "YellowBird",
+      "x": -3.166,
+      "y": -1.32581
+    },
+    {
+      "angle": 0,
+      "definition": "YellowBird",
+      "id": "YellowBird_3",
+      "name": "YellowBird_3",
+      "startNumber": 5,
+      "type": "YellowBird",
+      "x": -11.3175,
+      "y": -1.29901
+    },
+    {
+      "angle": 0,
+      "definition": "YellowBird",
+      "id": "YellowBird_4",
+      "name": "YellowBird_4",
+      "startNumber": 1,
+      "type": "YellowBird",
+      "x": -0.764762,
+      "y": -1.04447
+    },
+    {
+      "angle": 0,
+      "definition": "YellowBird",
+      "id": "YellowBird_5",
+      "name": "YellowBird_5",
+      "startNumber": 3,
+      "type": "YellowBird",
+      "x": -5.8888,
+      "y": -1.29881
+    },
+    {
+      "angle": 0,
+      "definition": "Ground",
+      "id": "ground",
+      "name": "ground",
+      "type": "Ground",
+      "x": 41.7527,
+      "y": 5
+    }
+  ],
+  "originalId": "Level23",
+  "physicsToWorld": 20,
+  "slingshot": {
+    "x": -0.764762,
+    "y": -8.44447
+  },
+  "stage": 20,
+  "starLimits": [
+    37000,
+    50000
+  ],
+  "theme": "theme1"
+}

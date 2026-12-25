@@ -1,0 +1,9 @@
+{
+  "levels": [
+    {"id": "1-01"},
+    {"id": "1-03"},
+    {"id": "1-10"},
+    {"id": "1-16"},
+    {"id": "1-20", "replaceBirds": {"1": "BlackBird", "2": "BlackBird"}}
+  ]
+}

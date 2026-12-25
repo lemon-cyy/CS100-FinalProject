@@ -1,0 +1,731 @@
+{
+  "ambient_theme1": [
+    "ambient_white_dryforest.mp3"
+  ],
+  "ambient_theme2": [
+    "ambient_green_jungleish.mp3"
+  ],
+  "ambient_theme3": [
+    "ambient_red_savannah.mp3"
+  ],
+  "ambient_theme7": [
+    "ambient_city.mp3"
+  ],
+  "ball_bounce": [
+    "ball_bounce.wav"
+  ],
+  "balloon_pop": [
+    "balloon_pop.wav"
+  ],
+  "big_brother_awakens": [
+    "bigbrother_awakens.wav"
+  ],
+  "big_brother_collision": [
+    "bird 01 collision a1_low.wav",
+    "bird 01 collision a2_low.wav",
+    "bird 01 collision a3_low.wav",
+    "bird 01 collision a4_low.wav"
+  ],
+  "big_brother_flying": [
+    "bigbrother_fly.wav"
+  ],
+  "big_brother_select": [
+    "bigbrother_select.wav"
+  ],
+  "big_brother_special": [
+    "bigbrother_yell.wav"
+  ],
+  "big_brother_special_1": [
+    "bigbrother_yell.wav"
+  ],
+  "bird 01 collision a1": [
+    "bird 01 collision a1.wav"
+  ],
+  "bird 01 collision a1_low": [
+    "bird 01 collision a1_low.wav"
+  ],
+  "bird 01 collision a2": [
+    "bird 01 collision a2.wav"
+  ],
+  "bird 01 collision a2_low": [
+    "bird 01 collision a2_low.wav"
+  ],
+  "bird 01 collision a3": [
+    "bird 01 collision a3.wav"
+  ],
+  "bird 01 collision a3_low": [
+    "bird 01 collision a3_low.wav"
+  ],
+  "bird 01 collision a4": [
+    "bird 01 collision a4.wav"
+  ],
+  "bird 01 collision a4_low": [
+    "bird 01 collision a4_low.wav"
+  ],
+  "bird 02 collision a1": [
+    "bird 02 collision a1.wav"
+  ],
+  "bird 02 collision a2": [
+    "bird 02 collision a2.wav"
+  ],
+  "bird 02 collision a3": [
+    "bird 02 collision a3.wav"
+  ],
+  "bird 02 collision a4": [
+    "bird 02 collision a4.wav"
+  ],
+  "bird 02 collision a5": [
+    "bird 02 collision a5.wav"
+  ],
+  "bird 03 collision a1": [
+    "bird 03 collision a1.wav"
+  ],
+  "bird 03 collision a2": [
+    "bird 03 collision a2.wav"
+  ],
+  "bird 03 collision a3": [
+    "bird 03 collision a3.wav"
+  ],
+  "bird 03 collision a4": [
+    "bird 03 collision a4.wav"
+  ],
+  "bird 03 collision a5": [
+    "bird 03 collision a5.wav"
+  ],
+  "bird 04 collision a1": [
+    "bird 04 collision a1.wav"
+  ],
+  "bird 04 collision a2": [
+    "bird 04 collision a2.wav"
+  ],
+  "bird 04 collision a3": [
+    "bird 04 collision a3.wav"
+  ],
+  "bird 04 collision a4": [
+    "bird 04 collision a4.wav"
+  ],
+  "bird 05 collision a1": [
+    "bird 05 collision a1.wav"
+  ],
+  "bird 05 collision a2": [
+    "bird 05 collision a2.wav"
+  ],
+  "bird 05 collision a3": [
+    "bird 05 collision a3.wav"
+  ],
+  "bird 05 collision a4": [
+    "bird 05 collision a4.wav"
+  ],
+  "bird 05 collision a5": [
+    "bird 05 collision a5.wav"
+  ],
+  "bird next military a1": [
+    "bird next military a1.wav"
+  ],
+  "bird next military a2": [
+    "bird next military a2.wav"
+  ],
+  "bird next military a3": [
+    "bird next military a3.wav"
+  ],
+  "bird shot a1": [
+    "bird shot-a1.wav"
+  ],
+  "bird shot a2": [
+    "bird shot-a2.wav"
+  ],
+  "bird shot a3": [
+    "bird shot-a3.wav"
+  ],
+  "bird_01_collision": [
+    "bird 01 collision a1.wav",
+    "bird 01 collision a2.wav",
+    "bird 01 collision a3.wav",
+    "bird 01 collision a4.wav"
+  ],
+  "bird_01_flying": [
+    "bird 01 flying.wav"
+  ],
+  "bird_01_select": [
+    "bird 01 select.wav"
+  ],
+  "bird_02_collision": [
+    "bird 02 collision a1.wav",
+    "bird 02 collision a2.wav",
+    "bird 02 collision a3.wav",
+    "bird 02 collision a4.wav",
+    "bird 02 collision a5.wav"
+  ],
+  "bird_02_flying": [
+    "bird 02 flying.wav"
+  ],
+  "bird_02_select": [
+    "bird 02 select.wav"
+  ],
+  "bird_03_collision": [
+    "bird 03 collision a1.wav",
+    "bird 03 collision a2.wav",
+    "bird 03 collision a3.wav",
+    "bird 03 collision a4.wav",
+    "bird 03 collision a5.wav"
+  ],
+  "bird_03_flying": [
+    "bird 03 flying.wav"
+  ],
+  "bird_03_select": [
+    "bird 03 select.wav"
+  ],
+  "bird_04_collision": [
+    "bird 04 collision a1.wav",
+    "bird 04 collision a2.wav",
+    "bird 04 collision a3.wav",
+    "bird 04 collision a4.wav"
+  ],
+  "bird_04_flying": [
+    "bird 04 flying.wav"
+  ],
+  "bird_04_select": [
+    "bird 04 select.wav"
+  ],
+  "bird_05_collision": [
+    "bird 05 collision a1.wav",
+    "bird 05 collision a2.wav",
+    "bird 05 collision a3.wav",
+    "bird 05 collision a4.wav",
+    "bird 05 collision a5.wav"
+  ],
+  "bird_05_flying": [
+    "bird 05 flying.wav"
+  ],
+  "bird_05_select": [
+    "bird 05 select.wav"
+  ],
+  "bird_06_flying": [
+    "bird_06_flying.wav"
+  ],
+  "bird_destroyed": [
+    "bird destroyed.wav"
+  ],
+  "bird_misc": [
+    "bird misc a1.wav",
+    "bird misc a2.wav",
+    "bird misc a3.wav",
+    "bird misc a4.wav",
+    "bird misc a5.wav",
+    "bird misc a6.wav",
+    "bird misc a7.wav",
+    "bird misc a8.wav",
+    "bird misc a9.wav",
+    "bird misc a10.wav",
+    "bird misc a11.wav",
+    "bird misc a12.wav"
+  ],
+  "bird_misc_a1": [
+    "bird misc a1.wav"
+  ],
+  "bird_misc_a10": [
+    "bird misc a10.wav"
+  ],
+  "bird_misc_a11": [
+    "bird misc a11.wav"
+  ],
+  "bird_misc_a12": [
+    "bird misc a12.wav"
+  ],
+  "bird_misc_a2": [
+    "bird misc a2.wav"
+  ],
+  "bird_misc_a3": [
+    "bird misc a3.wav"
+  ],
+  "bird_misc_a4": [
+    "bird misc a4.wav"
+  ],
+  "bird_misc_a5": [
+    "bird misc a5.wav"
+  ],
+  "bird_misc_a6": [
+    "bird misc a6.wav"
+  ],
+  "bird_misc_a7": [
+    "bird misc a7.wav"
+  ],
+  "bird_misc_a8": [
+    "bird misc a8.wav"
+  ],
+  "bird_misc_a9": [
+    "bird misc a9.wav"
+  ],
+  "bird_next": [],
+  "bird_next_military": [
+    "bird next military a1.wav",
+    "bird next military a2.wav",
+    "bird next military a3.wav"
+  ],
+  "bird_pushing_egg_out": [
+    "bird pushing egg out.wav"
+  ],
+  "bird_shot": [
+    "bird shot-a1.wav",
+    "bird shot-a2.wav",
+    "bird shot-a3.wav"
+  ],
+  "birds_boss": [
+    "birds_boss.mp3"
+  ],
+  "birds_intro": [
+    "birds_intro.mp3"
+  ],
+  "birds_outro": [
+    "birds_outro.mp3"
+  ],
+  "boomerang_activate": [
+    "boomerang_activate.wav"
+  ],
+  "boomerang_select": [
+    "boomerang_select.wav"
+  ],
+  "boomerang_swish": [
+    "boomerang_swish.wav"
+  ],
+  "button_radio": [
+    "button_radio.wav"
+  ],
+  "construction_theme1": [
+    "ambient_construction.mp3"
+  ],
+  "funky_theme": [
+    "funky_theme.mp3"
+  ],
+  "game_complete": [
+    "game_complete.mp3"
+  ],
+  "goldenegg": [
+    "goldenegg.wav"
+  ],
+  "level clear military a1": [
+    "level clear military a1.mp3"
+  ],
+  "level clear military a2": [
+    "level clear military a2.mp3"
+  ],
+  "level failed piglets a1": [
+    "level failed piglets a1.mp3"
+  ],
+  "level failed piglets a2": [
+    "level failed piglets a2.mp3"
+  ],
+  "level start military a1": [
+    "level start military a1.mp3"
+  ],
+  "level start military a2": [
+    "level start military a2.mp3"
+  ],
+  "level_clear_military": [
+    "level clear military a1.mp3",
+    "level clear military a2.mp3"
+  ],
+  "level_complete": [
+    "level_complete.mp3"
+  ],
+  "level_failed_piglets": [
+    "level failed piglets a1.mp3",
+    "level failed piglets a2.mp3"
+  ],
+  "level_start_military": [
+    "level start military a1.mp3",
+    "level start military a2.mp3"
+  ],
+  "light collision a1": [
+    "ice light collision a1.wav"
+  ],
+  "light collision a2": [
+    "ice light collision a2.wav"
+  ],
+  "light collision a3": [
+    "ice light collision a3.wav"
+  ],
+  "light collision a4": [
+    "ice light collision a4.wav"
+  ],
+  "light collision a5": [
+    "ice light collision a5.wav"
+  ],
+  "light collision a6": [
+    "ice light collision a6.wav"
+  ],
+  "light collision a7": [
+    "ice light collision a7.wav"
+  ],
+  "light collision a8": [
+    "ice light collision a8.wav"
+  ],
+  "light damage a1": [
+    "light damage a1.wav"
+  ],
+  "light damage a2": [
+    "light damage a2.wav"
+  ],
+  "light damage a3": [
+    "light damage a3.wav"
+  ],
+  "light destroyed a1": [
+    "light destroyed a1.wav"
+  ],
+  "light destroyed a2": [
+    "light destroyed a2.wav"
+  ],
+  "light destroyed a3": [
+    "light destroyed a3.wav"
+  ],
+  "light_collision": [
+    "ice light collision a1.wav",
+    "ice light collision a2.wav",
+    "ice light collision a3.wav",
+    "ice light collision a4.wav",
+    "ice light collision a5.wav",
+    "ice light collision a6.wav",
+    "ice light collision a7.wav",
+    "ice light collision a8.wav"
+  ],
+  "light_damage": [
+    "light damage a1.wav",
+    "light damage a2.wav",
+    "light damage a3.wav"
+  ],
+  "light_destroyed": [
+    "light destroyed a1.wav",
+    "light destroyed a2.wav",
+    "light destroyed a3.wav"
+  ],
+  "light_rolling": [
+    "light rolling.wav"
+  ],
+  "menu_back": [
+    "menu back.wav"
+  ],
+  "menu_confirm": [
+    "menu confirm.wav"
+  ],
+  "menu_select": [
+    "menu select.wav"
+  ],
+  "mighty_eagle_thump": [
+    "mightyeagle_thump.wav"
+  ],
+  "mighty_eagle_yell": [
+    "mightyeagle.wav"
+  ],
+  "noteC": [
+    "piano-c.wav"
+  ],
+  "noteCis": [
+    "piano-cis.wav"
+  ],
+  "noteD": [
+    "piano-d.wav"
+  ],
+  "noteE": [
+    "piano-e.wav"
+  ],
+  "noteF": [
+    "piano-f.wav"
+  ],
+  "noteFis": [
+    "piano-fis.wav"
+  ],
+  "noteG": [
+    "piano-g.wav"
+  ],
+  "notedis": [
+    "piano-dis.wav"
+  ],
+  "pig_bd": [
+    "pig_bd.wav"
+  ],
+  "pig_hi-hat_1": [
+    "pig_hi-hat_1.wav"
+  ],
+  "pig_hi-hat_2": [
+    "pig_hi-hat_2.wav"
+  ],
+  "pig_snare_1": [
+    "pig_snare_1.wav"
+  ],
+  "pig_snare_2": [
+    "pig_snare_2.wav"
+  ],
+  "pig_snare_3": [
+    "pig_snare_3.wav"
+  ],
+  "pig_snare_4": [
+    "pig_snare_4.wav"
+  ],
+  "piglette": [
+    "piglette oink a1.wav",
+    "piglette oink a2.wav",
+    "piglette oink a3.wav",
+    "piglette oink a4.wav",
+    "piglette oink a5.wav",
+    "piglette oink a8.wav",
+    "piglette oink a9.wav",
+    "piglette oink a10.wav",
+    "piglette oink a11.wav",
+    "piglette oink a12.wav"
+  ],
+  "piglette collision a1": [
+    "piglette collision a1.wav"
+  ],
+  "piglette collision a2": [
+    "piglette collision a2.wav"
+  ],
+  "piglette collision a3": [
+    "piglette collision a3.wav"
+  ],
+  "piglette collision a4": [
+    "piglette collision a4.wav"
+  ],
+  "piglette collision a5": [
+    "piglette collision a5.wav"
+  ],
+  "piglette collision a6": [
+    "piglette collision a6.wav"
+  ],
+  "piglette collision a7": [
+    "piglette collision a7.wav"
+  ],
+  "piglette collision a8": [
+    "piglette collision a8.wav"
+  ],
+  "piglette damage a1": [
+    "piglette damage a1.wav"
+  ],
+  "piglette damage a2": [
+    "piglette damage a2.wav"
+  ],
+  "piglette damage a3": [
+    "piglette damage a3.wav"
+  ],
+  "piglette damage a4": [
+    "piglette damage a4.wav"
+  ],
+  "piglette damage a5": [
+    "piglette damage a5.wav"
+  ],
+  "piglette damage a6": [
+    "piglette damage a6.wav"
+  ],
+  "piglette damage a7": [
+    "piglette damage a7.wav"
+  ],
+  "piglette damage a8": [
+    "piglette damage a8.wav"
+  ],
+  "piglette_a1": [
+    "piglette oink a1.wav"
+  ],
+  "piglette_a10": [
+    "piglette oink a10.wav"
+  ],
+  "piglette_a11": [
+    "piglette oink a11.wav"
+  ],
+  "piglette_a12": [
+    "piglette oink a12.wav"
+  ],
+  "piglette_a2": [
+    "piglette oink a2.wav"
+  ],
+  "piglette_a3": [
+    "piglette oink a3.wav"
+  ],
+  "piglette_a4": [
+    "piglette oink a4.wav"
+  ],
+  "piglette_a5": [
+    "piglette oink a5.wav"
+  ],
+  "piglette_a8": [
+    "piglette oink a8.wav"
+  ],
+  "piglette_a9": [
+    "piglette oink a9.wav"
+  ],
+  "piglette_collision": [
+    "piglette collision a1.wav",
+    "piglette collision a2.wav",
+    "piglette collision a3.wav",
+    "piglette collision a4.wav",
+    "piglette collision a5.wav",
+    "piglette collision a6.wav",
+    "piglette collision a7.wav",
+    "piglette collision a8.wav"
+  ],
+  "piglette_damage": [
+    "piglette damage a1.wav",
+    "piglette damage a2.wav",
+    "piglette damage a3.wav",
+    "piglette damage a4.wav",
+    "piglette damage a5.wav",
+    "piglette damage a6.wav",
+    "piglette damage a7.wav",
+    "piglette damage a8.wav"
+  ],
+  "piglette_destroyed": [
+    "piglette destroyed.wav"
+  ],
+  "piglette_oink_story": [
+    "piglette oink story.wav"
+  ],
+  "red_special": [
+    "redbird_yell01.wav",
+    "redbird_yell02.wav",
+    "redbird_yell03.wav"
+  ],
+  "red_special_1": [
+    "redbird_yell01.wav"
+  ],
+  "red_special_2": [
+    "redbird_yell02.wav"
+  ],
+  "red_special_3": [
+    "redbird_yell03.wav"
+  ],
+  "rock collision a1": [
+    "rock collision a1.wav"
+  ],
+  "rock collision a2": [
+    "rock collision a2.wav"
+  ],
+  "rock collision a3": [
+    "rock collision a3.wav"
+  ],
+  "rock collision a4": [
+    "rock collision a4.wav"
+  ],
+  "rock collision a5": [
+    "rock collision a5.wav"
+  ],
+  "rock damage a1": [
+    "rock damage a1.wav"
+  ],
+  "rock damage a2": [
+    "rock damage a2.wav"
+  ],
+  "rock damage a3": [
+    "rock damage a3.wav"
+  ],
+  "rock destroyed a1": [
+    "rock destroyed a1.wav"
+  ],
+  "rock destroyed a2": [
+    "rock destroyed a2.wav"
+  ],
+  "rock destroyed a3": [
+    "rock destroyed a3.wav"
+  ],
+  "rock_collision": [
+    "rock collision a1.wav",
+    "rock collision a2.wav",
+    "rock collision a3.wav",
+    "rock collision a4.wav",
+    "rock collision a5.wav"
+  ],
+  "rock_damage": [
+    "rock damage a1.wav",
+    "rock damage a2.wav",
+    "rock damage a3.wav"
+  ],
+  "rock_destroyed": [
+    "rock destroyed a1.wav",
+    "rock destroyed a2.wav",
+    "rock destroyed a3.wav"
+  ],
+  "rock_rolling": [
+    "rock rolling.wav"
+  ],
+  "slingshot_stretched": [
+    "slingshot streched.wav"
+  ],
+  "special_boost": [
+    "special boost.wav"
+  ],
+  "special_egg": [
+    "special group.wav"
+  ],
+  "special_explosion": [
+    "special egg explosion.wav"
+  ],
+  "special_group": [
+    "special egg.wav"
+  ],
+  "star_collect": [
+    "star_collect.wav"
+  ],
+  "title_theme": [
+    "title_theme.mp3"
+  ],
+  "tnt_explodes": [
+    "tnt box explodes.wav"
+  ],
+  "trampoline": [
+    "trampoline.wav"
+  ],
+  "wood collision a1": [
+    "wood collision a1.wav"
+  ],
+  "wood collision a2": [
+    "wood collision a2.wav"
+  ],
+  "wood collision a3": [
+    "wood collision a3.wav"
+  ],
+  "wood collision a4": [
+    "wood collision a4.wav"
+  ],
+  "wood collision a5": [
+    "wood collision a5.wav"
+  ],
+  "wood collision a6": [
+    "wood collision a6.wav"
+  ],
+  "wood damage a1": [
+    "wood damage a1.wav"
+  ],
+  "wood damage a2": [
+    "wood damage a2.wav"
+  ],
+  "wood damage a3": [
+    "wood damage a3.wav"
+  ],
+  "wood destroyed a1": [
+    "wood destroyed a1.wav"
+  ],
+  "wood destroyed a2": [
+    "wood destroyed a2.wav"
+  ],
+  "wood destroyed a3": [
+    "wood destroyed a3.wav"
+  ],
+  "wood_collision": [
+    "wood collision a1.wav",
+    "wood collision a2.wav",
+    "wood collision a3.wav",
+    "wood collision a4.wav",
+    "wood collision a5.wav",
+    "wood collision a6.wav"
+  ],
+  "wood_damage": [
+    "wood damage a1.wav",
+    "wood damage a2.wav",
+    "wood damage a3.wav"
+  ],
+  "wood_destroyed": [
+    "wood destroyed a1.wav",
+    "wood destroyed a2.wav",
+    "wood destroyed a3.wav"
+  ],
+  "wood_rolling": [
+    "wood rolling.wav"
+  ]
+}

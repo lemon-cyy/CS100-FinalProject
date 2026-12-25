@@ -1,0 +1,264 @@
+{
+  "birds": [
+    "RedBird",
+    "RedBird",
+    "RedBird",
+    "RedBird"
+  ],
+  "camera": {
+    "bird": {
+      "bottom": -44.0212,
+      "ipad": {
+        "px": -355.581,
+        "py": -291.265,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.708255,
+        "sy": 0.708255
+      },
+      "iphone": {
+        "bottom": -44.0212,
+        "left": -1003.97,
+        "px": -665.938,
+        "py": -136.834,
+        "right": 946.562,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.71,
+        "sy": 0.71,
+        "top": -362.186
+      },
+      "left": -1003.97,
+      "px": -665.938,
+      "py": -136.834,
+      "right": 946.562,
+      "screenHeight": 320,
+      "screenWidth": 480,
+      "sx": 0.71,
+      "sy": 0.71,
+      "top": -362.186,
+      "version": "0.02"
+    },
+    "castle": {
+      "bottom": 132.725,
+      "ipad": {
+        "bottom": 226.836,
+        "left": 76.8755,
+        "px": 710.339,
+        "py": -248.262,
+        "right": 1343.8,
+        "screenHeight": 768,
+        "screenWidth": 1024,
+        "sx": 0.808255,
+        "sy": 0.808255,
+        "top": -723.36
+      },
+      "iphone": {
+        "bottom": 132.725,
+        "left": 270.506,
+        "px": 741.094,
+        "py": -181,
+        "right": 1211.68,
+        "screenHeight": 320,
+        "screenWidth": 480,
+        "sx": 0.51,
+        "sy": 0.51,
+        "top": -494.725
+      },
+      "left": 270.506,
+      "px": 741.094,
+      "py": -181,
+      "right": 1211.68,
+      "screenHeight": 320,
+      "screenWidth": 480,
+      "sx": 0.51,
+      "sy": 0.51,
+      "top": -494.725,
+      "version": "0.02"
+    }
+  },
+  "chapter": 1,
+  "groundY": 0.0,
+  "id": "1-03",
+  "joints": [],
+  "objects": [
+    {
+      "angle": 6.42143e-06,
+      "definition": "ExtraBlockSmiley",
+      "id": "ExtraBlockSmiley_1",
+      "name": "ExtraBlockSmiley_1",
+      "type": "ExtraBlockSmiley",
+      "x": 49.7381,
+      "y": -11.2489
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_1",
+      "name": "RedBird_1",
+      "startNumber": 1,
+      "type": "RedBird",
+      "x": -39.0873,
+      "y": -0.89095
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_5",
+      "name": "RedBird_5",
+      "startNumber": 2,
+      "type": "RedBird",
+      "x": -43.1232,
+      "y": -0.86917
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_6",
+      "name": "RedBird_6",
+      "startNumber": 3,
+      "type": "RedBird",
+      "x": -45.9361,
+      "y": -0.84038
+    },
+    {
+      "angle": 0,
+      "definition": "RedBird",
+      "id": "RedBird_7",
+      "name": "RedBird_7",
+      "startNumber": 4,
+      "type": "RedBird",
+      "x": -48.7416,
+      "y": -0.970949
+    },
+    {
+      "angle": 6.28245,
+      "definition": "SmallPiglette",
+      "id": "SmallPiglette_6",
+      "name": "SmallPiglette_6",
+      "type": "SmallPiglette",
+      "x": 43.2249,
+      "y": -1.29528
+    },
+    {
+      "angle": 6.28305,
+      "definition": "SmallPiglette",
+      "id": "SmallPiglette_7",
+      "name": "SmallPiglette_7",
+      "type": "SmallPiglette",
+      "x": 40.3879,
+      "y": -1.29424
+    },
+    {
+      "angle": 4.71239,
+      "definition": "StaticBlockTheme01_04",
+      "id": "StaticBlockTheme03_04_1",
+      "name": "StaticBlockTheme03_04_1",
+      "type": "StaticBlockTheme01_04",
+      "x": 25.3969,
+      "y": -3.93708
+    },
+    {
+      "angle": 2.3562,
+      "definition": "StaticBlockTheme01_05",
+      "id": "StaticBlockTheme03_05_3",
+      "name": "StaticBlockTheme03_05_3",
+      "type": "StaticBlockTheme01_05",
+      "x": 23.111,
+      "y": 0.567871
+    },
+    {
+      "angle": 3.927,
+      "definition": "StaticBlockTheme01_05",
+      "id": "StaticBlockTheme03_05_4",
+      "name": "StaticBlockTheme03_05_4",
+      "type": "StaticBlockTheme01_05",
+      "x": 27.7644,
+      "y": 0.518361
+    },
+    {
+      "angle": 4.71332,
+      "definition": "StoneBlock4",
+      "id": "StoneBlock4_1",
+      "name": "StoneBlock4_1",
+      "type": "StoneBlock4",
+      "x": 48.1759,
+      "y": -2.22646
+    },
+    {
+      "angle": 4.71121,
+      "definition": "StoneBlock4",
+      "id": "StoneBlock4_2",
+      "name": "StoneBlock4_2",
+      "type": "StoneBlock4",
+      "x": 51.2736,
+      "y": -2.22581
+    },
+    {
+      "angle": 0.000730186,
+      "definition": "StoneBlock4",
+      "id": "StoneBlock4_3",
+      "name": "StoneBlock4_3",
+      "type": "StoneBlock4",
+      "x": 49.6852,
+      "y": -4.74019
+    },
+    {
+      "angle": 0.00100568,
+      "definition": "WoodBlock2",
+      "id": "WoodBlock2_1",
+      "name": "WoodBlock2_1",
+      "type": "WoodBlock2",
+      "x": 49.7169,
+      "y": -8.87707
+    },
+    {
+      "angle": 0.000362389,
+      "definition": "WoodBlock5",
+      "id": "WoodBlock5_1",
+      "name": "WoodBlock5_1",
+      "type": "WoodBlock5",
+      "x": 49.7473,
+      "y": -6.27274
+    },
+    {
+      "angle": 0.000407223,
+      "definition": "WoodBlock6",
+      "id": "WoodBlock6_1",
+      "name": "WoodBlock6_1",
+      "type": "WoodBlock6",
+      "x": 49.8158,
+      "y": -7.81415
+    },
+    {
+      "angle": 1.57075,
+      "definition": "WoodBlock7",
+      "id": "WoodBlock7_1",
+      "name": "WoodBlock7_1",
+      "type": "WoodBlock7",
+      "x": 25.4278,
+      "y": -8.17166
+    },
+    {
+      "angle": 0,
+      "definition": "Ground",
+      "id": "ground",
+      "name": "ground",
+      "type": "Ground",
+      "x": 3.9761,
+      "y": 5
+    }
+  ],
+  "originalId": "Level53",
+  "physicsToWorld": 20,
+  "slingshot": {
+    "x": -39.0873,
+    "y": -8.240950000000002
+  },
+  "stage": 3,
+  "starLimits": [
+    31000,
+    41000
+  ],
+  "theme": "theme1"
+}
